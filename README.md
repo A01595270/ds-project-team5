@@ -1,19 +1,22 @@
+# ds-project-team5
+
 Tarea2_equipo5.
 
 Las notebooks se deben leer de la siguiente forma:
-Primero: nb01_estructura_perfilado.ipynb 
-Segundo: nb02_preguntas_visualizaciones.ipynb
+-Primero: nb01_estructura_perfilado.ipynb 
+-Segundo: nb02_preguntas_visualizaciones.ipynb
 
 Nombre del proyecto: ds-project-team5
-Integrantes:
-      *Jimena Bello 
-      *Kevin Hugo Basurto Gómez
-Fuente de los datos: https://datos.cdmx.gob.mx/dataset/incidentes-viales-c5 
+**Integrantes:**
+      -Jimena Bello 
+      -Kevin Hugo Basurto Gómez
+**Fuente de los datos:** [Incidentes viales C5 - Datos Abiertos CDMX]https://datos.cdmx.gob.mx/dataset/incidentes-viales-c5 
+
 Objetivo del análisis: Analizar los incidentes reportados por Centro de Comando, Control, Cómputo, Comunicaciones y Contacto Ciudadano (C5), para generar información de la forma, cantidad, ubicación y frecuencia de las entidades y eventos. 
 
 Instrucciones para reproducir el entorno: uv sync: Entrar al repositorio ds-project-team5, revisar que se encuentra en la rama main y leer el README.md, posteriormente correr uv sync y abrir Visual Studio mediante el comando code. 
 
-Qué realiza cada integrante y cómo se conectan ambas partes del análisis: El primer notebook fue realizado principalmente por el integrante Kevin Basurto con apoyo de Jimena Belllo; mientras el segundo notebook fue realizado por Jimena Bello con ayuda de Kevin Basurto para la reformulación de interpretaciones.  
+Qué realiza cada integrante y cómo se conectan ambas partes del análisis: El primer notebook fue realizado principalmente por el integrante Kevin Basurto con apoyo de Jimena Bello; mientras el segundo notebook fue realizado por Jimena Bello con ayuda de Kevin Basurto para la reformulación de interpretaciones.  
 
 La lista de notebooks finales que debo revisar, en el orden de lectura, diferenciándolos de los notebooks de pruebas o borradores que hayan subido:
 Lectura del primer notebook, resguardado en la rama feature/analisis-datos, notebook nb01_estructura_perfilado.ipynb.
